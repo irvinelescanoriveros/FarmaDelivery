@@ -5,32 +5,27 @@ document.addEventListener("DOMContentLoaded", function () {
     // =========================
     let formulario = document.getElementById("formulario");
 
-    // 👉 elementos del pedido
     let producto = document.getElementById("producto");
     let cantidad = document.getElementById("cantidad");
     let total = document.getElementById("total");
 
-    // 👉 precios simulados (sin base de datos)
     let precios = {
         "Paracetamol": 5,
         "Ibuprofeno": 8,
         "Vitamina C": 10
     };
 
-    // 👉 función calcular total
     function calcularTotal() {
         let prod = producto.value;
         let cant = parseInt(cantidad.value);
 
         if (precios[prod] && cant > 0) {
-            let resultado = precios[prod] * cant;
-            total.innerText = "Total: S/ " + resultado;
+            total.innerText = "Total: S/ " + (precios[prod] * cant);
         } else {
             total.innerText = "Total: S/ 0";
         }
     }
 
-    // 👉 eventos para calcular en tiempo real
     if (producto && cantidad && total) {
         producto.addEventListener("change", calcularTotal);
         cantidad.addEventListener("input", calcularTotal);
@@ -43,22 +38,19 @@ document.addEventListener("DOMContentLoaded", function () {
         formulario.addEventListener("submit", function (e) {
             e.preventDefault();
 
-            let productoVal = document.getElementById("producto").value;
-            let cantidadVal = document.getElementById("cantidad").value;
+            let productoVal = producto.value;
+            let cantidadVal = cantidad.value;
             let distrito = document.getElementById("distrito").value;
 
             if (productoVal === "" || cantidadVal === "" || distrito === "") {
-                alert("Por favor completa los campos obligatorios");
+                alert("Completa los campos obligatorios");
                 return;
             }
 
             alert("Pedido realizado correctamente 👍");
             formulario.reset();
 
-            // reset total
-            if (total) {
-                total.innerText = "Total: S/ 0";
-            }
+            if (total) total.innerText = "Total: S/ 0";
         });
     }
 
@@ -80,7 +72,7 @@ document.addEventListener("DOMContentLoaded", function () {
             }
 
             alert("Bienvenido 👍");
-            window.location.href = "../principal/";
+            window.location.href = "../principal/index.html";
         });
     }
 
@@ -104,13 +96,16 @@ document.addEventListener("DOMContentLoaded", function () {
             }
 
             alert("Usuario registrado correctamente 👍");
-            window.location.href = "../login/";
+            window.location.href = "../login/index.html";
         });
     }
 
 });
 
+// =========================
+// CERRAR SESIÓN
+// =========================
 function cerrarSesion() {
     alert("Sesión cerrada 👋");
-    window.location.href = "../login/";
+    window.location.href = "../login/index.html";
 }

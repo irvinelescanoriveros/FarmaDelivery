@@ -26,12 +26,29 @@
             </form>
 
             <p>¿No tienes cuenta?</p>
-            <a href="../registro/" class="btn-registro">
+            <a href="../registro/index.html" class="btn-registro">
                 Registrarse
             </a>
 
         </div>
     </div>
+
+    <script>
+        document.getElementById("loginForm").addEventListener("submit", function(e) {
+            e.preventDefault();
+
+            let usuario = document.getElementById("usuario").value.trim();
+            let password = document.getElementById("password").value.trim();
+
+            if (usuario === "" || password === "") {
+                alert("Completa los campos");
+                return;
+            }
+
+            alert("Bienvenido 👍");
+            window.location.href = "../principal/index.html";
+        });
+    </script>
 
     <!-- JS DEL SISTEMA -->
     <script src="../js/script.js"></script>

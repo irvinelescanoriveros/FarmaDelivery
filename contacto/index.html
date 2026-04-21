@@ -22,11 +22,11 @@
 
     <!-- NAV -->
     <nav>
-        <a href="../principal/">Inicio</a>
-        <a href="../productos/">Productos</a>
-        <a href="../delivery/">Delivery</a>
-        <a href="../pedido/">Pedido</a>
-        <a href="../contacto/">Contacto</a>
+        <a href="../principal/index.html">Inicio</a>
+        <a href="../productos/index.html">Productos</a>
+        <a href="../delivery/index.html">Delivery</a>
+        <a href="../pedido/index.html">Pedido</a>
+        <a href="../contacto/index.html">Contacto</a>
     </nav>
 
     <!-- CONTENIDO -->
@@ -34,35 +34,35 @@
 
         <div class="header contacto-header">
 
-    <span>Contáctanos</span>
+            <span>Contáctanos</span>
 
-    <div class="redes-contacto">
+            <div class="redes-contacto">
 
-    <a href="https://www.facebook.com" target="_blank">
-        <img src="../imagenes/facebooklogo.png" alt="Facebook">
-    </a>
+                <a href="https://www.facebook.com" target="_blank">
+                    <img src="../imagenes/facebooklogo.png" alt="Facebook">
+                </a>
 
-    <a href="https://www.instagram.com" target="_blank">
-        <img src="../imagenes/instagramlogo.png" alt="Instagram">
-    </a>
+                <a href="https://www.instagram.com" target="_blank">
+                    <img src="../imagenes/instagramlogo.png" alt="Instagram">
+                </a>
 
-    <a href="https://www.tiktok.com" target="_blank">
-        <img src="../imagenes/tiktoklogo.png" alt="TikTok">
-    </a>
+                <a href="https://www.tiktok.com" target="_blank">
+                    <img src="../imagenes/tiktoklogo.png" alt="TikTok">
+                </a>
 
-    <a href="https://mail.google.com" target="_blank">
-        <img src="../imagenes/gmaillogo.png" alt="Gmail">
-    </a>
+                <a href="https://mail.google.com" target="_blank">
+                    <img src="../imagenes/gmaillogo.png" alt="Gmail">
+                </a>
 
-</div>
+            </div>
 
-</div>
+        </div>
 
         <!-- MAPA -->
         <section class="mapa-contacto">
             <a href="https://maps.google.com/?q=Farmacias+Peruanas+Lima" target="_blank">
-    <img src="../imagenes/Ubicacion.png" alt="Ubicación FarmaDelivery" class="img-mapa">
-</a>
+                <img src="../imagenes/Ubicacion.png" alt="Ubicación FarmaDelivery" class="img-mapa">
+            </a>
         </section>
 
         <!-- SECCIÓN PRINCIPAL -->
@@ -73,20 +73,11 @@
 
                 <img src="../imagenes/Atencionalcliente.png" alt="Atención al cliente" class="img-contacto-principal">
 
-                <p>
-                    Si tienes dudas sobre tus pedidos, productos o delivery,
-                    puedes comunicarte con nosotros.
-                </p>
+                <p>Si tienes dudas sobre tus pedidos, productos o delivery, puedes comunicarte con nosotros.</p>
 
-                <p>
-                    Estamos disponibles para ayudarte con consultas sobre pedidos,
-                    métodos de pago, horarios y zonas de cobertura.
-                </p>
+                <p>Estamos disponibles para ayudarte con consultas sobre pedidos, métodos de pago, horarios y zonas de cobertura.</p>
 
-                <p>
-                    FarmaDelivery realiza entregas rápidas y seguras en diferentes
-                    distritos de Lima.
-                </p>
+                <p>FarmaDelivery realiza entregas rápidas y seguras en diferentes distritos de Lima.</p>
 
                 <div class="info-contacto">
                     <p><strong>📞 Teléfono:</strong> +51 999 999 999</p>
@@ -132,12 +123,19 @@
     <footer>
         <p>© 2026 FarmaDelivery - Todos los derechos reservados</p>
     </footer>
-<script>
-function mostrarMensaje(event){
-    event.preventDefault();
-    alert("Mensaje enviado correctamente 👍");
-}
-</script>
-<script src="../js/script.js"></script>
+
+    <script>
+        function mostrarMensaje(event){
+            event.preventDefault();
+            alert("Mensaje enviado correctamente 👍");
+        }
+
+        function cerrarSesion() {
+            alert("Sesión cerrada 👋");
+            window.location.href = "../login/index.html";
+        }
+    </script>
+
+    <script src="../js/script.js"></script>
 </body>
 </html>

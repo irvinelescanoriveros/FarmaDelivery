@@ -9,22 +9,22 @@
 </head>
 <body>
 
-   <header class="header-bar">
+    <header class="header-bar">
 
-    <h1>FarmaDelivery</h1>
+        <h1>FarmaDelivery</h1>
 
-    <button class="logout-btn" onclick="cerrarSesion()">
-        Cerrar sesión
-    </button>
+        <button class="logout-btn" onclick="cerrarSesion()">
+            Cerrar sesión
+        </button>
 
-</header>
+    </header>
 
     <nav>
-        <a href="../principal/">Inicio</a>
-        <a href="../productos/">Productos</a>
-        <a href="../delivery/">Delivery</a>
-        <a href="../pedido/">Pedido</a>
-        <a href="../contacto/">Contacto</a>
+        <a href="../principal/index.html">Inicio</a>
+        <a href="../productos/index.html">Productos</a>
+        <a href="../delivery/index.html">Delivery</a>
+        <a href="../pedido/index.html">Pedido</a>
+        <a href="../contacto/index.html">Contacto</a>
     </nav>
 
     <div class="contenedor">
@@ -32,6 +32,7 @@
         <div class="header">
             Formulario de Pedido
         </div>
+
         <img src="../imagenes/carritocompras.png" alt="Carrito de compras" class="img-pedido">
 
         <form id="formulario">
@@ -40,17 +41,15 @@
 
                 <label>Producto</label>
                 <select id="producto" required>
-    <option value="">Seleccione</option>
-    <option value="Paracetamol">Paracetamol</option>
-    <option value="Ibuprofeno">Ibuprofeno</option>
-    <option value="Vitamina C">Vitamina C</option>
-</select>
+                    <option value="">Seleccione</option>
+                    <option value="Paracetamol">Paracetamol</option>
+                    <option value="Ibuprofeno">Ibuprofeno</option>
+                    <option value="Vitamina C">Vitamina C</option>
+                </select>
 
                 <label>Cantidad</label>
                 <input type="number" id="cantidad" min="1" required>
 
-                <!--  MONTO TOTAL -->
-                
                 <label>Monto Total</label>
                 <p id="total">Total: S/ 0</p>
 
