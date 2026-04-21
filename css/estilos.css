@@ -1,0 +1,376 @@
+/* ===================== RESET ===================== */
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+}
+
+/* ===================== LOGIN ===================== */
+.login-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.login-box{
+    width: 300px;
+    padding: 30px;
+    text-align: center;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0px 0px 10px gray;
+}
+
+.logo{
+    width: 180px;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+/* ===================== HEADER ===================== */
+.header-bar{
+    display: flex;
+    align-items: center;
+    position: relative;
+    padding: 20px;
+    background-color: #1e3d2f;
+    color: white;
+}
+
+.header-bar h1{
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    margin: 0;
+}
+
+.logout-btn{
+    margin-left: auto;
+    padding: 10px 15px;
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.logout-btn:hover{
+    background-color: #c0392b;
+}
+
+/* ===================== MENU ===================== */
+nav{
+    padding: 15px;
+    text-align: center;
+    background-color: #2e8b57;
+}
+
+nav a{
+    margin: 0 15px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover{
+    color: #d4ffd4;
+}
+
+/* ===================== CONTENEDOR ===================== */
+.contenedor{
+    width: 90%;
+    max-width: 900px;
+    margin: 30px auto;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px gray;
+    overflow: hidden;
+}
+
+.header{
+    padding: 15px;
+    background-color: #1e3d2f;
+    color: white;
+    text-align: center;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* ===================== FORMULARIOS ===================== */
+.columna{
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+}
+
+label{
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="number"],
+input[type="date"],
+input[type="password"],
+input[type="tel"],
+select,
+textarea{
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #999;
+    border-radius: 5px;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus,
+select:focus,
+textarea:focus{
+    border: 1px solid #2e8b57;
+    box-shadow: 0 0 5px #2e8b57;
+}
+
+textarea{
+    resize: none;
+}
+
+/* ===================== BOTONES ===================== */
+.botones{
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding-top: 20px;
+}
+
+.cancelar,
+.comprar{
+    flex: 1;
+    padding: 12px 20px;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.cancelar{
+    background-color: red;
+}
+
+.cancelar:hover{
+    background-color: darkred;
+}
+
+.comprar{
+    background-color: green;
+}
+
+.comprar:hover{
+    background-color: darkgreen;
+}
+
+/* ===================== TABLAS ===================== */
+.tabla-productos{
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+    font-size: 15px;
+}
+
+.tabla-productos th{
+    padding: 12px;
+    background-color: #2e8b57;
+    color: white;
+    text-align: left;
+}
+
+.tabla-productos td{
+    padding: 10px;
+    border: 1px solid #ccc;
+}
+
+.tabla-productos tr:nth-child(even){
+    background-color: #f2f2f2;
+}
+
+.tabla-productos tr:hover{
+    background-color: #dff5e1;
+}
+
+.img-tabla{
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+}
+
+/* ===================== HOME ===================== */
+.banner{
+    padding: 40px 20px;
+    background-color: #dff5e1;
+    text-align: center;
+}
+
+.img-banner{
+    width: 300px;
+    max-width: 100%;
+    margin-top: 20px;
+}
+
+.home-seccion{
+    display: flex;
+    gap: 30px;
+    padding: 20px;
+    align-items: flex-start;
+}
+
+.home-info{
+    flex: 1;
+}
+
+.home-info h3{
+    margin-top: 15px;
+    color: #1e3d2f;
+}
+
+.home-img{
+    flex: 1;
+    text-align: center;
+}
+
+.img-home{
+    width: 250px;
+    max-width: 100%;
+    margin-bottom: 15px;
+    border-radius: 10px;
+}
+
+.home-img p{
+    padding: 10px;
+    background-color: #f2f2f2;
+    border-radius: 10px;
+}
+
+/* ===================== DELIVERY ===================== */
+.img-delivery{
+    width: 300px;
+    max-width: 100%;
+    display: block;
+    margin: 20px auto;
+}
+
+/* ===================== PEDIDO ===================== */
+.img-pedido{
+    width: 180px;
+    max-width: 100%;
+    display: block;
+    margin: 20px auto;
+}
+
+/* ===================== CONTACTO ===================== */
+.contacto-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+}
+
+.contacto-header span{
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.redes-contacto{
+    display: flex;
+    gap: 30px;
+}
+
+.redes-contacto img{
+    width: 28px;
+    height: 28px;
+    object-fit: contain;
+}
+
+.contacto-seccion{
+    display: flex;
+    gap: 30px;
+    padding: 20px;
+    align-items: flex-start;
+}
+
+.info-contacto-box{
+    flex: 1;
+}
+
+.formulario-contacto{
+    flex: 1;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px #ccc;
+}
+
+.formulario-contacto h3{
+    margin-top: 0;
+    color: #1e3d2f;
+}
+
+.img-contacto-principal{
+    width: 220px;
+    max-width: 100%;
+    display: block;
+    margin: 0 auto 20px auto;
+}
+
+.info-contacto{
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #f2f2f2;
+    border-radius: 10px;
+    box-shadow: 0px 0px 5px #ccc;
+}
+
+.mapa-contacto{
+    padding: 20px;
+    text-align: center;
+}
+
+.img-mapa{
+    width: 100%;
+    max-width: 700px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px #ccc;
+}
+
+/* ===================== FOOTER ===================== */
+footer{
+    margin-top: 30px;
+    padding: 15px;
+    background-color: #1e3d2f;
+    color: white;
+    text-align: center;
+}
+
+/* ===================== RESPONSIVE ===================== */
+@media (max-width: 768px){
+    .contacto-seccion,
+    .home-seccion{
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 600px){
+    .botones{
+        flex-direction: column;
+    }
+
+    .cancelar,
+    .comprar{
+        width: 100%;
+    }
+}

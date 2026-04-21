@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delivery | FarmaDelivery</title>
+
+    <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header-bar">
+
+        <h1>FarmaDelivery</h1>
+
+        <button class="logout-btn" onclick="cerrarSesion()">
+            Cerrar sesión
+        </button>
+
+    </header>
+
+    <!-- NAV -->
+    <nav>
+        <a href="../principal/">Inicio</a>
+        <a href="../productos/">Productos</a>
+        <a href="../delivery/">Delivery</a>
+        <a href="../pedido/">Pedido</a>
+        <a href="../contacto/">Contacto</a>
+    </nav>
+
+    <!-- CONTENEDOR -->
+    <div class="contenedor">
+
+        <div class="header">
+            Servicio de Delivery
+        </div>
+
+        <section class="columna">
+
+            <h3>🚚 ¿Cómo funciona nuestro delivery?</h3>
+            <p>
+                En FarmaDelivery realizamos entregas rápidas y seguras directamente a tu domicilio.
+                Solo realiza tu pedido y nosotros nos encargamos del resto.
+            </p>
+
+            <h3>⏱ Tiempo de entrega</h3>
+            <p>
+                El tiempo estimado de entrega es de 30 a 60 minutos dependiendo de la zona.
+            </p>
+
+            <h3>📍 Zonas de cobertura</h3>
+            <img src="../imagenes/mapa.png" alt="Mapa de zonas de cobertura" class="img-delivery">
+            <ul>
+                <li>Ate</li>
+                <li>La Molina</li>
+                <li>San Juan de Lurigancho</li>
+                <li>Santa Anita</li>
+                <li>Surco</li>
+            </ul>
+
+            <table class="tabla-productos">
+                <thead>
+                    <tr>
+                        <th>Distrito</th>
+                        <th>Tiempo Aproximado</th>
+                        <th>Costo</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Ate</td>
+                        <td>30 min</td>
+                        <td>S/ 3.00</td>
+                    </tr>
+
+                    <tr>
+                        <td>La Molina</td>
+                        <td>40 min</td>
+                        <td>S/ 5.00</td>
+                    </tr>
+
+                    <tr>
+                        <td>San Juan de Lurigancho</td>
+                        <td>70 min</td>
+                        <td>S/ 8.00</td>
+                    </tr>
+
+                    <tr>
+                        <td>Santa Anita</td>
+                        <td>35 min</td>
+                        <td>S/ 5.00</td>
+                    </tr>
+
+                    <tr>
+                        <td>Surco</td>
+                        <td>45 min</td>
+                        <td>S/ 5.00</td>
+                    </tr>
+                </tbody>
+            </table>
+
+
+            <h3>🔒 Seguridad</h3>
+            <p>
+                Todos los pedidos son verificados para garantizar la entrega correcta de medicamentos.
+            </p>
+
+        </section>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 FarmaDelivery - Todos los derechos reservados</p>
+    </footer>
+<script src="../js/script.js"></script>
+</body>
+</html>

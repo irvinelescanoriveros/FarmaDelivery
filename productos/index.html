@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productos | FarmaDelivery</title>
+
+    <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+  <header class="header-bar">
+
+    <h1>FarmaDelivery</h1>
+
+    <button class="logout-btn" onclick="cerrarSesion()">
+        Cerrar sesión
+    </button>
+
+</header>
+
+    <!-- NAV -->
+    <nav>
+        <a href="../principal/">Inicio</a>
+        <a href="../productos/">Productos</a>
+        <a href="../delivery/">Delivery</a>
+        <a href="../pedido/">Pedido</a>
+        <a href="../contacto/">Contacto</a>
+    </nav>
+
+    <!-- CONTENEDOR -->
+    <div class="contenedor">
+
+        <div class="header">
+            Catálogo de Productos
+        </div>
+
+        <section class="columna">
+
+            <p>Selecciona los medicamentos disponibles en nuestra farmacia online.</p>
+
+            <!-- TABLA DE PRODUCTOS -->
+            <table class="tabla-productos">
+
+                <thead>
+                    <tr>
+                        <th>Imagen</th>
+                        <th>Producto</th>
+                        <th>Descripción</th>
+                        <th>Precio (S/)</th>
+                        <th>Disponibilidad</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+    <tr>
+        <td><img src="../imagenes/Paracetamol.png" alt="Paracetamol" class="img-tabla"></td>
+        <td>Paracetamol</td>
+        <td>Analgésico y antipirético</td>
+        <td>5.00</td>
+        <td>Disponible</td>
+    </tr>
+
+    <tr>
+        <td><img src="../imagenes/ibuprofeno.png" alt="Ibuprofeno" class="img-tabla"></td>
+        <td>Ibuprofeno</td>
+        <td>Antiinflamatorio</td>
+        <td>8.00</td>
+        <td>Disponible</td>
+    </tr>
+
+    <tr>
+        <td><img src="../imagenes/vitaminac.png" alt="Vitamina C" class="img-tabla"></td>
+        <td>Vitamina C</td>
+        <td>Refuerza el sistema inmune</td>
+        <td>10.00</td>
+        <td>Disponible</td>
+    </tr>
+
+    <tr>
+        <td><img src="../imagenes/amoxicilina.png" alt="Amoxicilina" class="img-tabla"></td>
+        <td>Amoxicilina</td>
+        <td>Antibiótico</td>
+        <td>12.00</td>
+        <td>Stock limitado</td>
+    </tr>
+    <tr>
+    <td><img src="../imagenes/aspirina.png" alt="Aspirina" class="img-tabla"></td>
+    <td>Aspirina</td>
+    <td>Alivia dolor y fiebre</td>
+    <td>6.00</td>
+    <td>Disponible</td>
+</tr>
+
+<tr>
+    <td><img src="../imagenes/loratadina.png" alt="Loratadina" class="img-tabla"></td>
+    <td>Loratadina</td>
+    <td>Antialérgico</td>
+    <td>9.00</td>
+    <td>Disponible</td>
+</tr>
+</tbody>
+
+            </table>
+
+        </section>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 FarmaDelivery - Todos los derechos reservados</p>
+    </footer>
+<script src="../js/script.js"></script>
+</body>
+</html>

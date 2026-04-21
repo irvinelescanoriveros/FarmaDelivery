@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | FarmaDelivery</title>
+
+    <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header-bar">
+
+        <h1>FarmaDelivery</h1>
+
+        <button class="logout-btn" onclick="cerrarSesion()">
+            Cerrar sesión
+        </button>
+
+    </header>
+
+    <!-- NAV -->
+    <nav>
+        <a href="../principal/">Inicio</a>
+        <a href="../productos/">Productos</a>
+        <a href="../delivery/">Delivery</a>
+        <a href="../pedido/">Pedido</a>
+        <a href="../contacto/">Contacto</a>
+    </nav>
+
+    <!-- CONTENIDO -->
+    <div class="contenedor">
+
+        <div class="header contacto-header">
+
+    <span>Contáctanos</span>
+
+    <div class="redes-contacto">
+
+    <a href="https://www.facebook.com" target="_blank">
+        <img src="../imagenes/facebooklogo.png" alt="Facebook">
+    </a>
+
+    <a href="https://www.instagram.com" target="_blank">
+        <img src="../imagenes/instagramlogo.png" alt="Instagram">
+    </a>
+
+    <a href="https://www.tiktok.com" target="_blank">
+        <img src="../imagenes/tiktoklogo.png" alt="TikTok">
+    </a>
+
+    <a href="https://mail.google.com" target="_blank">
+        <img src="../imagenes/gmaillogo.png" alt="Gmail">
+    </a>
+
+</div>
+
+</div>
+
+        <!-- MAPA -->
+        <section class="mapa-contacto">
+            <a href="https://maps.google.com/?q=Farmacias+Peruanas+Lima" target="_blank">
+    <img src="../imagenes/Ubicacion.png" alt="Ubicación FarmaDelivery" class="img-mapa">
+</a>
+        </section>
+
+        <!-- SECCIÓN PRINCIPAL -->
+        <section class="contacto-seccion">
+
+            <!-- INFORMACIÓN -->
+            <div class="info-contacto-box">
+
+                <img src="../imagenes/Atencionalcliente.png" alt="Atención al cliente" class="img-contacto-principal">
+
+                <p>
+                    Si tienes dudas sobre tus pedidos, productos o delivery,
+                    puedes comunicarte con nosotros.
+                </p>
+
+                <p>
+                    Estamos disponibles para ayudarte con consultas sobre pedidos,
+                    métodos de pago, horarios y zonas de cobertura.
+                </p>
+
+                <p>
+                    FarmaDelivery realiza entregas rápidas y seguras en diferentes
+                    distritos de Lima.
+                </p>
+
+                <div class="info-contacto">
+                    <p><strong>📞 Teléfono:</strong> +51 999 999 999</p>
+                    <p><strong>📧 Correo:</strong> contacto@farmadelivery.com</p>
+                    <p><strong>🕒 Horario:</strong> 8:00 AM - 8:00 PM</p>
+                </div>
+
+            </div>
+
+            <!-- FORMULARIO -->
+            <div class="formulario-contacto">
+
+                <h3>Formulario de Contacto</h3>
+
+                <form onsubmit="mostrarMensaje(event)">
+
+                    <label>Nombre</label>
+                    <input type="text" placeholder="Tu nombre" required>
+
+                    <label>Correo</label>
+                    <input type="email" placeholder="Tu correo" required>
+
+                    <label>Teléfono</label>
+                    <input type="tel" placeholder="Tu teléfono">
+
+                    <label>Mensaje</label>
+                    <textarea rows="4" placeholder="Escribe tu mensaje"></textarea>
+
+                    <div class="botones">
+                        <button type="reset" class="cancelar">Limpiar</button>
+                        <button type="submit" class="comprar">Enviar</button>
+                    </div>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 FarmaDelivery - Todos los derechos reservados</p>
+    </footer>
+<script>
+function mostrarMensaje(event){
+    event.preventDefault();
+    alert("Mensaje enviado correctamente 👍");
+}
+</script>
+<script src="../js/script.js"></script>
+</body>
+</html>

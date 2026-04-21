@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pedido | FarmaDelivery</title>
+
+    <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+
+   <header class="header-bar">
+
+    <h1>FarmaDelivery</h1>
+
+    <button class="logout-btn" onclick="cerrarSesion()">
+        Cerrar sesión
+    </button>
+
+</header>
+
+    <nav>
+        <a href="../principal/">Inicio</a>
+        <a href="../productos/">Productos</a>
+        <a href="../delivery/">Delivery</a>
+        <a href="../pedido/">Pedido</a>
+        <a href="../contacto/">Contacto</a>
+    </nav>
+
+    <div class="contenedor">
+
+        <div class="header">
+            Formulario de Pedido
+        </div>
+        <img src="../imagenes/carritocompras.png" alt="Carrito de compras" class="img-pedido">
+
+        <form id="formulario">
+
+            <div class="columna">
+
+                <label>Producto</label>
+                <select id="producto" required>
+    <option value="">Seleccione</option>
+    <option value="Paracetamol">Paracetamol</option>
+    <option value="Ibuprofeno">Ibuprofeno</option>
+    <option value="Vitamina C">Vitamina C</option>
+</select>
+
+                <label>Cantidad</label>
+                <input type="number" id="cantidad" min="1" required>
+
+                <!--  MONTO TOTAL -->
+                
+                <label>Monto Total</label>
+                <p id="total">Total: S/ 0</p>
+
+                <label>Distrito</label>
+                <select id="distrito" required>
+                    <option value="">Seleccione</option>
+                    <option>Ate</option>
+                    <option>La Molina</option>
+                    <option>San Juan de Lurigancho</option>
+                </select>
+
+                <label>Dirección</label>
+                <input type="text" id="direccion" required>
+
+                <label>Fecha de Entrega</label>
+                <input type="date" id="fecha" required>
+
+                <label>Método de Pago</label>
+                <select id="pago" required>
+                    <option value="">Seleccione</option>
+                    <option>Efectivo</option>
+                    <option>Yape</option>
+                    <option>Tarjeta</option>
+                </select>
+
+                <label>Comentarios</label>
+                <textarea id="comentarios" rows="4"></textarea>
+            </div>
+
+            <div class="botones">
+                <button type="reset" class="cancelar">Cancelar</button>
+                <button type="submit" class="comprar">Realizar Pedido</button>
+            </div>
+
+        </form>
+
+    </div>
+
+    <footer>
+        <p>© 2026 FarmaDelivery - Todos los derechos reservados</p>
+    </footer>
+
+    <script src="../js/script.js"></script>
+
+</body>
+</html>
